@@ -133,13 +133,13 @@ Openwater uses a Technical Steering Committee (TSC) governance model inspired by
 
 Openwater uses a deliberate two-layer licensing model:
 
-- **AGPL-3.0 core — permanent.** The foundational scientific work (device firmware, sensing and
-  measurement algorithms, beamforming, reconstruction, signal processing, calibration, and hardware
-  reference designs) is licensed **AGPL-3.0 and stays that way.** Moving anything out of the core
-  requires explicit board approval.
-- **Apache-2.0 extensions.** The integration layer — 3D Slicer extensions, wellness and veterinary
-  modules, partner SDKs, and language bindings — is Apache-2.0, so researchers, clinicians, and
-  companies can adopt and build on it freely.
+- **AGPL-3.0 core — permanent.** The foundational scientific work (sensing and measurement
+  algorithms, beamforming, reconstruction, signal processing, calibration, and hardware reference
+  designs) is licensed **AGPL-3.0 and stays that way.** Moving anything out of the core requires
+  explicit board approval.
+- **Apache-2.0 extensions.** Device firmware and the integration layer — 3D Slicer extensions,
+  wellness and veterinary modules, partner SDKs, and language bindings — are Apache-2.0, so
+  researchers, clinicians, and companies can adopt and build on them freely.
 
 The authoritative, per-path assignment lives in
 [`license-manifest`](https://github.com/OpenwaterHealth/license-manifest) — its public Git history is

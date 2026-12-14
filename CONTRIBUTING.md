@@ -8,10 +8,10 @@ overrides them.
 Openwater uses a deliberate two-layer license architecture. **Which layer your change touches
 determines the license of your contribution.**
 
-- **AGPL-3.0 core (permanent):** device firmware, sensing/measurement algorithms, beamforming,
+- **AGPL-3.0 core (permanent):** sensing/measurement algorithms, beamforming,
   reconstruction, signal processing, calibration core, and hardware reference designs. Contributions
   to these are AGPL-3.0. The core boundary does not move without explicit board approval.
-- **Apache-2.0 extensions:** 3D Slicer extensions, wellness/veterinary modules, partner SDKs, and
+- **Apache-2.0 extensions:** device firmware, 3D Slicer extensions, wellness/veterinary modules, partner SDKs, and
   language bindings. Contributions to these are Apache-2.0.
 
 The authoritative, per-path assignment is in
